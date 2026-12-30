@@ -4,14 +4,22 @@
 
 - **The README is in English now,** with the Persian one beside it in `README.fa.md` and a new banner for each. The check looks for every skill in both. [The example brain](https://github.com/sysp0/ganjnameh-example) greets you in both languages too.
 - **`brain-capture` looks before it judges:** when you talk about a page or a design, it opens the thing itself first. It also reads a new note whole before it writes into it, and settles the board only once the note is filled.
-- **A fresh start for this repository.** Its history begins with this version. Installed through Claude Code? Nothing to do, "update my brain" works as before. Did you `git clone` it earlier? Git refuses the next update once; run this and update again:
+- **A fresh start for this repository.** Its history begins with this version, so a copy from before needs one step, once. Your brain is a folder of its own and stays as it is.
+
+  Installed through Claude Code:
+
+  ```bash
+  claude plugin marketplace remove ganjnameh
+  claude plugin marketplace add sysp0/ganjnameh
+  claude plugin install ganjnameh@ganjnameh
+  ```
+
+  Cloned with git:
 
   ```bash
   git -C ~/ganjnameh fetch origin main
   git -C ~/ganjnameh reset --hard FETCH_HEAD
   ```
-
-  Your brain is a folder of its own and stays as it is.
 
 ## 0.4.1 (2026-12-29)
 
