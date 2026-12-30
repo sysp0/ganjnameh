@@ -1,0 +1,35 @@
+{
+  "name": "ganjnameh",
+  "version": "0.4.2",
+  "description": "A second brain you talk to. Say something once: it keeps it up to date and answers later with what is true today. Plain files on your own machine. Persian first.",
+  "author": {
+    "name": "sysp0",
+    "url": "https://sysp0.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "second-brain",
+    "memory",
+    "notes",
+    "obsidian",
+    "persian",
+    "farsi",
+    "learning"
+  ],
+  "skills": [
+    "./skills/setup/setup-brain",
+    "./skills/setup/new-expert",
+    "./skills/keep/brain-capture",
+    "./skills/keep/fact-keeper",
+    "./skills/keep/goal-keeper",
+    "./skills/keep/librarian",
+    "./skills/keep/task-keeper",
+    "./skills/learn/decision-card",
+    "./skills/learn/experts",
+    "./skills/learn/mentor-log",
+    "./skills/learn/product-research-log",
+    "./skills/learn/product-scenario-explainer",
+    "./skills/share/linkedin-post",
+    "./skills/share/linkedin-review"
+  ]
+}
