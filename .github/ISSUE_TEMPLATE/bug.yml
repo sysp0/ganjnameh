@@ -1,0 +1,22 @@
+name: چیزی درست کار نمی‌کند · Something is broken
+description: دستوری که خطا داد یا جوابی که غلط بود
+labels: [bug]
+body:
+  - type: textarea
+    id: said
+    attributes:
+      label: چه گفتی یا چه دستوری زدی؟ · What did you say or run?
+      description: متن یادداشت‌های خصوصی، رمز یا توکن را این‌جا نگذار. · Leave out private notes, passwords and tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: چه شد و انتظار چه داشتی؟ · What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: کجا؟ · Where?
+      placeholder: Claude Code / Codex / Hermes، Linux / macOS، Python 3.13

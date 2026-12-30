@@ -1,0 +1,23 @@
+name: یک ایده · An idea
+description: چیزی که در مغز خودت ساخته‌ای و به درد بقیه هم می‌خورد
+labels: [idea]
+body:
+  - type: input
+    id: say
+    attributes:
+      label: چه می‌گویی؟ · What do you say?
+      placeholder: «هر شنبه خرج هفته رو بگو»
+    validations:
+      required: true
+  - type: input
+    id: happens
+    attributes:
+      label: چه اتفاقی می‌افتد؟ · What happens?
+    validations:
+      required: true
+  - type: textarea
+    id: helped
+    attributes:
+      label: یک بار واقعی که کمک کرد · One real case where it helped
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+# Settings of this vault. The plugin reads them; an update of the plugin never writes here.
+
+# engine = "~/ganjnameh"        # only when the plugin is a folder of your own, not an installed plugin
+language = "fa"
+# timezone = "Europe/Berlin"    # your own, when the brain lives on a server in another zone
+
+[review]
+max = 7                         # the weekly message asks about at most this many things
+stale_days = 14                 # a line of «وضعیت امروز» older than this is asked about
+
+[tasks]
+# where = "files"               # files, github:me/tasks or gitlab:group/project; `brain.py task where --to …` writes it
+
+[experts]
+business = true
+senior = true

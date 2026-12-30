@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ganjnameh",
+  "version": "0.4.2",
+  "description": "A second brain you talk to. Say something once: it keeps it up to date and answers later with what is true today. Plain files on your own machine. Persian first.",
+  "author": { "name": "sysp0", "url": "https://sysp0.com" },
+  "license": "MIT"
+}

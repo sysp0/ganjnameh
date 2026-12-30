@@ -1,0 +1,8 @@
+{
+  "name": "ganjnameh",
+  "description": "Ganjnameh, a second brain you talk to",
+  "owner": { "name": "sysp0", "url": "https://sysp0.com" },
+  "plugins": [
+    { "name": "ganjnameh", "source": "./", "version": "0.4.2", "description": "A second brain you talk to. Say something once: it keeps it up to date and answers later with what is true today. Plain files on your own machine. Persian first." }
+  ]
+}

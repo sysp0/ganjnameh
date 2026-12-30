@@ -1,0 +1,17 @@
+# Secrets and machine settings
+.env
+.env.*
+*.key
+*.pem
+
+# Notes that must never leave this machine
+local-only/
+
+# A link to the installed plugin, made again on each machine
+.agents/ganjnameh
+
+# Editor state
+.obsidian/
+.trash/
+.DS_Store
+__pycache__/
